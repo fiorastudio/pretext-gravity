@@ -4,10 +4,15 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "dev": "npm run dev:portfolio",
+    "dev:experiment": "vite --config apps/pretext-experiment/vite.config.ts",
+    "dev:portfolio": "vite --config apps/portfolio-site/vite.config.ts",
+    "build": "npm run build:experiment && npm run build:portfolio",
+    "build:experiment": "tsc -b apps/pretext-experiment/tsconfig.json && vite build --config apps/pretext-experiment/vite.config.ts",
+    "build:portfolio": "tsc -b apps/portfolio-site/tsconfig.json && vite build --config apps/portfolio-site/vite.config.ts",
+    "lint": "eslint apps",
+    "preview:experiment": "vite preview --config apps/pretext-experiment/vite.config.ts",
+    "preview:portfolio": "vite preview --config apps/portfolio-site/vite.config.ts"
   },
   "dependencies": {
     "@chenglou/pretext": "^0.0.3",
