@@ -1,9 +1,9 @@
 :root {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  color: #1f1817;
-  background: #f6efe4;
+  color: #171311;
+  background: #f4ebdf;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
